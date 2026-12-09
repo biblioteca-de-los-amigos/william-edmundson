@@ -1,7 +1,9 @@
 == Capítulo XIV
 
-[.offset]
-+++[+++De 1694 a 1696, gran parte del diario de Edmundson consiste en un relato de sus
+[quote]
+____
++++[+++Nota del editor: De 1694 a 1696,
+gran parte del diario de Edmundson consiste en un relato de sus
 viajes y labores entre los Amigos, en el que menciona los lugares que visitó y las
 reuniones a las que asistió, pero ofrece pocos detalles de su experiencia personal.
 Durante este tiempo asistió a la Reunión Anual en Londres y visitó a los Amigos en
@@ -12,10 +14,11 @@ los asuntos de la iglesia. También participó en los esfuerzos para oponerse a 
 legislación relativa al cobro de los diezmos.
 Aunque la debilidad le impidió viajar a Londres en 1696,
 más adelante reanudó sus visitas en Irlanda y asistió a la Reunión Nacional Semestral
-en Dublín.]
+en Dublín.
 
 [.offset]
-Su diario continúa:
+Su diario continúa:]
+____
 
 Cuando terminó el servicio de esta reunión,
 me despedí de los Amigos y hermanos en la abundancia desbordante del amor de Dios,
@@ -87,8 +90,9 @@ con sus aplazamientos, durante tres días, en los cuales el Señor renovó mis f
 y me alegré de haber estado allí por causa del servicio. Cuando terminó,
 regresé a casa a fines del undécimo mes de 1696.
 
-[.offset]
-+++[+++En 1697, William Edmundson volvió a viajar entre los Amigos de Gales e
+[quote]
+____
++++[+++Nota del editor: En 1697, William Edmundson volvió a viajar entre los Amigos de Gales e
 Inglaterra, asistiendo a varias reuniones anuales y visitando reuniones en gran parte
 de Inglaterra. Aunque la enfermedad interrumpió su viaje por algún tiempo,
 continuó sus labores, prestando particular atención al gobierno y la disciplina de la
@@ -97,10 +101,11 @@ tiempo en Dublín antes de llegar a su casa cerca de Rosenallis. Poco después,
 él y Mary Strangman presentaron a los Amigos sus intenciones de contraer matrimonio.
 También participó en los esfuerzos para oponerse a una propuesta de ley relativa a los
 diezmos y asistió a la Reunión Semestral en Dublín antes de regresar a casa,
-donde se recuperó de otro período de enfermedad.]
+donde se recuperó de otro período de enfermedad.
 
 [.offset]
-Retomando su diario:
+Retomando su diario:]
+____
 
 Después de que los Amigos hubieron considerado durante algún tiempo mis intenciones de
 casarme con Mary Strangman, y de que se hicieron las averiguaciones y se halló todo

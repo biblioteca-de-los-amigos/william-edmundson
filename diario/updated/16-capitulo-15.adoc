@@ -227,8 +227,9 @@ William Edmundson
 
 --
 
-[.offset]
-+++[+++En las siguientes secciones de su diario,
+[quote]
+____
++++[+++Nota del editor: En las siguientes secciones de su diario,
 William Edmundson continúa relatando sus viajes y labores en el Evangelio,
 visitando a los Amigos por toda Irlanda y viajando a Inglaterra en 1702 y 1703.
 Estos relatos consisten en gran parte en breves descripciones de reuniones y asuntos de
@@ -237,10 +238,11 @@ y una carta escrita en defensa de un maestro cuáquero a quien se amenazaba con 
 cárcel por enseñar sin una licencia concedida por el obispo.
 Después de regresar de Inglaterra en 1703, continuó visitando reuniones en Irlanda,
 pero para 1704 su avanzada edad y debilidad corporal lo habían limitado en gran medida
-a las reuniones más cercanas a casa.]
+a las reuniones más cercanas a casa.
 
 [.offset]
-Su diario continúa:
+Su diario continúa:]
+____
 
 En casa mi enfermedad aumentó, de modo que todo mi cuerpo estaba bajo gran aflicción y
 dolor, casi al borde de la muerte. Nada podía darme alivio,
@@ -316,8 +318,10 @@ advertido a menudo con fidelidad del peligro,
 que Dios dio a los judíos en el desierto, cuando menospreciaron el pan que les daba del
 cielo y desearon las ollas de carne, las cebollas y los ajos de Egipto.
 
-[.offset]
-+++[+++De 1705 a 1710, William Edmundson recibió fuerzas para continuar sus viajes en
+[quote]
+____
++++[+++Nota del editor: De 1705 a 1710,
+William Edmundson recibió fuerzas para continuar sus viajes en
 el servicio del Evangelio, visitando a los Amigos en diversas partes de Irlanda y
 asistiendo con frecuencia a las Reuniones Nacionales en Dublín.
 Aunque cada vez más agobiado por la edad y la debilidad corporal,
@@ -326,10 +330,11 @@ en la iglesia, particularmente en lo relativo al matrimonio.
 Junto con los relatos de estos viajes y reuniones,
 cuenta la oposición que a veces encontraba,
 su preocupación por los Amigos encarcelados por causa de los diezmos,
-y la larga enfermedad y sorprendente recuperación de su esposa.]
+y la larga enfermedad y sorprendente recuperación de su esposa.
 
 [.offset]
-Su diario se reanuda en 1711:
+Su diario se reanuda en 1711:]
+____
 
 Como nuestra Reunión Trimestral de Leinster estaba convocada en Castledermot,
 y había sentido algunos impulsos en mi espíritu,

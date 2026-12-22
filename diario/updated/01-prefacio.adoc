@@ -106,7 +106,11 @@ sido instrumento.
 
 Estuvo en frecuentes viajes, en peligros por mar y por tierra, y en el desierto,
 tanto por bestias salvajes como por hombres sanguinarios,
-en el tiempo de las guerras indígenas en América; y por ladrones, o rapparees,
+en el tiempo de las guerras indígenas en América; y por ladrones, o rapparees,^
+footnote:[Los rapparees eran bandas armadas irlandesas irregulares,
+en gran parte católicas, que actuaban al margen del ejército regular.
+Algunas apoyaban la causa jacobita, pero muchas se dedicaban al robo,
+al hurto de ganado y al saqueo, particularmente durante el desorden de esta guerra.]
 en esta nación, en el tiempo de la reciente calamidad,
 quienes quemaron su casa y se lo llevaron con sus dos hijos,
 casi desnudos en la estación de invierno, para matarlos.
